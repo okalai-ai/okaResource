@@ -1,4 +1,4 @@
-# 🌍 okaResource
+# 🌍 okaLM
 
 We introduce the first foundational NLP resources for **[Kwanyama](https://okalex.org/)**, a Bantu language spoken by ~1.5 million people across Namibia and southern Angola. Despite its large speaker base, Kwanyama previously had no pretrained embeddings, no language models, and no labeled corpora. This project takes a concrete step toward bringing the language into modern NLP.
 
